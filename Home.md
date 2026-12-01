@@ -1,10 +1,12 @@
-# Project Wiki
+# CodeStreak Wiki
+
+CodeStreak is a 5-minute daily habit that trains learners to read and review code, with their study group sharing a streak.
 
 ## Design (jump to sections)
-- [User Stories & Acceptance](./Design#user-stories--acceptance)
-- [Architecture & Components](./Design#architecture--components)
-- [Data & Content](./Design#data--content)
-- [Risks & Constraints](./Design#risks--constraints)
+- [User Stories & Acceptance](https://github.com/dhwani1210/CodeStreak/wiki/Design#user-stories--acceptance)
+- [Architecture & Components](https://github.com/dhwani1210/CodeStreak/wiki/Design#architecture--components)
+- [Data & Content](https://github.com/dhwani1210/CodeStreak/wiki/Design#data--content)
+- [Risks & Constraints](https://github.com/dhwani1210/CodeStreak/wiki/Design#risks--constraints)
 
 ## Proposal
-- [Proposal](Proposal) (placeholder for Week 6)
+- Placeholder (Week 6)
