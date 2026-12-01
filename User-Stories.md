@@ -52,3 +52,10 @@ Each set of criteria traces to the user story with the same ID.
 ### US-8: Group streak
 1. **Given** all members finish within the same group day, **When** the last one finishes, **Then** the group streak goes up by 1.
 2. **Given** a member missed yesterday, **When** the new group day starts, **Then** the group streak resets to 0 and personal streaks are unaffected.
+
+## Decisions (if any)
+- **Open — group streak rule:** Lab 3 said the group streak grows when 75% of members finish; our Project Proposal says all eligible members. This draft uses the Proposal's rule (see US-8). Confirm by team vote before design freeze. — owner, date
+
+## Next Steps
+- [ ] Vote on the group streak rule (75% vs. all eligible members) and update US-8 if it changes (owner, before design freeze)
+- [ ] Add a MoSCoW priority (M/S/C/W) to each user story, as required by the design proposal template (owner, due date)
