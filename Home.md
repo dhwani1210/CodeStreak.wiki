@@ -6,12 +6,12 @@ CodeStreak is a 5-minute daily habit that trains learners to read and review cod
 
 ## Navigation
 
-- **[Design](Design)**
-  - [User Stories & Acceptance Criteria](User-Stories)
-  - [Architecture & Components](Architecture)
-  - [Data & Content](Data-and-Content)
-  - [Risks & Constraints](Risks-and-Constraints)
-- **[Proposal](Proposal)** (placeholder for Week 6)
+- **[Design](https://github.com/dhwani1210/CodeStreak/wiki/Design)**
+  - [User Stories & Acceptance Criteria](https://github.com/dhwani1210/CodeStreak/wiki/User-Stories)
+  - [Architecture & Components](https://github.com/dhwani1210/CodeStreak/wiki/Architecture)
+  - [Data & Content](https://github.com/dhwani1210/CodeStreak/wiki/Data-and-Content)
+  - [Risks & Constraints](https://github.com/dhwani1210/CodeStreak/wiki/Risks-and-Constraints)
+- **[Proposal](https://github.com/dhwani1210/CodeStreak/wiki/Proposal)** (placeholder for Week 6)
 
 ## Links
 
