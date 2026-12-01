@@ -2,18 +2,11 @@
 
 CodeStreak is a 5-minute daily habit that trains learners to read and review code, with their study group sharing a streak.
 
-**Team:** A+ Monsters · DIGT1161 Communication & Teamwork in Software Development
+## Design (jump to sections)
+- [User Stories & Acceptance](https://github.com/dhwani1210/CodeStreak/wiki/Design#user-stories--acceptance)
+- [Architecture & Components](https://github.com/dhwani1210/CodeStreak/wiki/Design#architecture--components)
+- [Data & Content](https://github.com/dhwani1210/CodeStreak/wiki/Design#data--content)
+- [Risks & Constraints](https://github.com/dhwani1210/CodeStreak/wiki/Design#risks--constraints)
 
-## Navigation
-
-- **[Design](https://github.com/dhwani1210/CodeStreak/wiki/Design)**
-  - [User Stories & Acceptance Criteria](https://github.com/dhwani1210/CodeStreak/wiki/User-Stories)
-  - [Architecture & Components](https://github.com/dhwani1210/CodeStreak/wiki/Architecture)
-  - [Data & Content](https://github.com/dhwani1210/CodeStreak/wiki/Data-and-Content)
-  - [Risks & Constraints](https://github.com/dhwani1210/CodeStreak/wiki/Risks-and-Constraints)
-- **[Proposal](https://github.com/dhwani1210/CodeStreak/wiki/Proposal)**
-
-## Links
-
-- [Repository](https://github.com/dhwani1210/CodeStreak)
-- [Design drafts in the repo](https://github.com/dhwani1210/CodeStreak/tree/main/Docs/design)
+## Proposal
+- Placeholder (Week 6)
