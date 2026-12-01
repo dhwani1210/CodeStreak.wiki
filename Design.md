@@ -1,6 +1,6 @@
 # Design
 
-CodeStreak's design document. Each section below was written in the repo under `Docs/design/`, reviewed and merged through a pull request, then published here.
+_Generated from [`Docs/design/`](https://github.com/dhwani1210/CodeStreak/tree/main/Docs/design) by the wiki sync workflow. Edit the files in the repo, not this page._
 
 ## User Stories & Acceptance
 
@@ -62,7 +62,7 @@ Each set of criteria traces to the user story with the same ID.
 - [ ] Vote on the group streak rule (75% vs. all eligible members) and update US-8 if it changes (owner, before design freeze)
 - [ ] Add a MoSCoW priority (M/S/C/W) to each user story, as required by the design proposal template (owner, due date)
 
-_Source: [repo version at this commit](https://github.com/dhwani1210/CodeStreak/blob/b93ceaf6501bb5d98685cd7ba22e653e73cedb38/Docs/design/user-stories.md)_
+_Source: [repo version at this commit](https://github.com/dhwani1210/CodeStreak/blob/ecba46bcb90ac42d22dc8ed2c4d813edb5b92f22/Docs/design/user-stories.md)_
 
 ## Architecture & Components
 
@@ -96,14 +96,14 @@ Answer checking is proposed to use prepared answers rather than execute learner-
 
 #### Technology status and scope
 
-- Next.js / React and Supabase were proposed in [Meeting 01](https://github.com/dhwani1210/CodeStreak/blob/b93ceaf6501bb5d98685cd7ba22e653e73cedb38/Docs/Meeting%2001); they are not recorded as confirmed technology decisions.
+- Next.js / React and Supabase were proposed in [Meeting 01](https://github.com/dhwani1210/CodeStreak/blob/ecba46bcb90ac42d22dc8ed2c4d813edb5b92f22/Docs/Meeting%2001); they are not recorded as confirmed technology decisions.
 - A possible mapping is Next.js / React for the web interface and application logic, with Supabase for authentication and data storage. Component boundaries above are logical responsibilities, not a requirement for separately deployed services.
 - The Data & Content draft specifies Python first and JavaScript later. These are challenge-content languages, not a decision to execute Python on the server. React Native was mentioned for possible mobile work, not as a requirement for this Lab 5 draft.
 - Reviewing AI-written code is a possible challenge topic; it does not imply that the MVP includes an AI API or generates challenges automatically.
 
 ### Decisions (if any)
 
-- The team selected the Code Review App project with short daily practice and shared study-group streaks — A+ Monsters team, September 27, 2026, recorded in [Meeting 01](https://github.com/dhwani1210/CodeStreak/blob/b93ceaf6501bb5d98685cd7ba22e653e73cedb38/Docs/Meeting%2001).
+- The team selected the Code Review App project with short daily practice and shared study-group streaks — A+ Monsters team, September 27, 2026, recorded in [Meeting 01](https://github.com/dhwani1210/CodeStreak/blob/ecba46bcb90ac42d22dc8ed2c4d813edb5b92f22/Docs/Meeting%2001).
 - No final framework, hosting, or database decision is recorded in the available meeting notes. The technology mapping above is proposed for team review.
 
 ### Next Steps
@@ -113,7 +113,7 @@ Answer checking is proposed to use prepared answers rather than execute learner-
 - [ ] Align stored records and access rules with the Data & Content and Risks & Constraints authors (owner: Student 2 with the relevant authors; due date: to be agreed).
 - [ ] Complete peer review and merge this document before the team's designated publisher copies it to the Wiki Design page (owner: Student 2 and assigned reviewer; due: before Lab 5 Wiki publication).
 
-_Source: [repo version at this commit](https://github.com/dhwani1210/CodeStreak/blob/b93ceaf6501bb5d98685cd7ba22e653e73cedb38/Docs/design/architecture.md)_
+_Source: [repo version at this commit](https://github.com/dhwani1210/CodeStreak/blob/ecba46bcb90ac42d22dc8ed2c4d813edb5b92f22/Docs/design/architecture.md)_
 
 ## Data & Content
 
@@ -168,7 +168,7 @@ This section covers what data CodeStreak saves and where the challenge content c
 - [ ] Write the challenge template file (F-33) (Dhwani, Dec 7, 2026)
 - [ ] Create the backend tables from the list above (Dev Lead, Dec 14, 2026)
 
-_Source: [repo version at this commit](https://github.com/dhwani1210/CodeStreak/blob/b93ceaf6501bb5d98685cd7ba22e653e73cedb38/Docs/design/Data-content.md)_
+_Source: [repo version at this commit](https://github.com/dhwani1210/CodeStreak/blob/ecba46bcb90ac42d22dc8ed2c4d813edb5b92f22/Docs/design/Data-content.md)_
 
 ## Risks & Constraints
 
@@ -207,4 +207,4 @@ This section lists the limits we are working within and the main things that cou
 - [ ] Add these risks to the GitHub Project board as a tracked card (Nicole, Dec 4)
 - [ ] Review risks at each bi-weekly retro and update likelihood (Nicole, ongoing)
 
-_Source: [repo version at this commit](https://github.com/dhwani1210/CodeStreak/blob/b93ceaf6501bb5d98685cd7ba22e653e73cedb38/Docs/design/risks-constraints.md)_
+_Source: [repo version at this commit](https://github.com/dhwani1210/CodeStreak/blob/ecba46bcb90ac42d22dc8ed2c4d813edb5b92f22/Docs/design/risks-constraints.md)_
